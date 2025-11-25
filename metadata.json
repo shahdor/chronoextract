@@ -1,0 +1,5 @@
+{
+  "name": "ChronoExtract",
+  "description": "Extracts dates from images and sorts them chronologically using Gemini.",
+  "requestFramePermissions": []
+}
